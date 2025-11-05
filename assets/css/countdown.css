@@ -1,0 +1,71 @@
+.countdown-timer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.time-unit {
+    text-align: center;
+}
+
+.time-value {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    min-width: 100px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.time-label {
+    font-size: 0.8rem;
+    color: #6c757d;
+    margin-top: 5px;
+    font-weight: normal;
+}
+
+.time-separator {
+    color: #667eea;
+    font-size: 2.5rem;
+}
+
+.pulse {
+    animation: pulse 1s ease-in-out;
+}
+
+@keyframes pulse {
+    0%, 100% { 
+        transform: scale(1); 
+    }
+    50% { 
+        transform: scale(1.05); 
+    }
+}
+
+.backup-item {
+    transition: all 0.3s ease;
+}
+
+.backup-item:hover {
+    background-color: #f8f9fa;
+    transform: translateX(5px);
+}
+
+@media (max-width: 768px) {
+    .countdown-timer {
+        font-size: 2rem;
+    }
+    
+    .time-value {
+        padding: 15px;
+        min-width: 70px;
+    }
+    
+    .time-separator {
+        font-size: 1.5rem;
+    }
+}
+

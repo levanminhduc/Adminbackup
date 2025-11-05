@@ -1,0 +1,9 @@
+vendor/
+data/scheduler.db
+logs/
+composer.phar
+composer-setup.php
+*.log
+.DS_Store
+Thumbs.db
+
